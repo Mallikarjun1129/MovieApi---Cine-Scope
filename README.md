@@ -47,7 +47,7 @@ project-folder/
 [
   {
     "email": "admin@gmail.com",
-    "password": "1234"
+    "password": "****"
   }
 ]
 
